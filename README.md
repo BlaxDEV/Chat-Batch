@@ -20,19 +20,19 @@ The four screenshots show the workflow in Gemini using disposable chats.
 
 ### 1. Open Chat Batch
 
-![The floating trash button at the bottom right of the Gemini library](1.PNG)
+![The floating trash button at the bottom right of the Gemini library](images/1.PNG)
 
 ### 2. Select conversations
 
-![Chat Batch showing two of three test chats selected](2.PNG)
+![Chat Batch showing two of three test chats selected](images/2.PNG)
 
 ### 3. Review and confirm
 
-![The confirmation panel listing the two conversations selected for deletion](3.PNG)
+![The confirmation panel listing the two conversations selected for deletion](images/3.PNG)
 
 ### 4. Check the result
 
-![The completion panel reporting that both selected chats were deleted](4.PNG)
+![The completion panel reporting that both selected chats were deleted](images/4.PNG)
 
 ## Privacy and permissions
 
@@ -55,6 +55,10 @@ The [automated browser tests](tests/verify-zen.cjs) use simulated pages and a fr
 ```sh
 node tests/verify-zen.cjs gestor-de-chats-por-lotes.xpi
 ```
+
+## Copyright
+
+The source is available for inspection. BlaxDev reserves all rights. See [LICENSE](LICENSE) for details about redistribution and GitHub forks.
 
 ## Support
 
