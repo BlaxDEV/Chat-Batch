@@ -1,8 +1,17 @@
-# ![](images/trash-32.png) Chat Batch
+# ![](images/trash-32.png) Chat Batch — Bulk AI Chat Deletion
 
-[Buy me a Ko-fi](https://ko-fi.com/blaxdev)
+**Created by [BlaxDev](https://github.com/BlaxDEV) · [Version 1.5.3](manifest.json)**
 
-Chat Batch is a Firefox extension by BlaxDev for finding, selecting, and deleting AI conversations in bulk. It supports ChatGPT, Claude, Gemini, Grok, Grok on X, and DeepSeek.
+<p align="center">
+  <a href="manifest.json"><img alt="Version 1.5.3" src="https://img.shields.io/badge/version-v1.5.3-ff1744?style=for-the-badge"></a>
+  <img alt="Browsers: Firefox and Zen" src="https://img.shields.io/badge/browsers-Firefox%20%7C%20Zen-363a40?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white">
+  <br>
+  <a href="https://ko-fi.com/blaxdev"><img alt="Buy me a Ko-fi" src="https://img.shields.io/badge/support-Buy%20me%20a%20Ko--fi-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white"></a>
+</p>
+
+---
+
+Find, select, and delete AI conversations in bulk on ChatGPT, Claude, Gemini, Grok, Grok on X, and DeepSeek.
 
 The source is published here so you can inspect what the extension does, what permissions it requests, and how the XPI is built.
 
