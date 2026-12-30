@@ -1,0 +1,71 @@
+{
+  "manifest_version": 2,
+  "name": "Chat Batch",
+  "version": "1.5.3",
+  "description": "Select and delete chats in ChatGPT, Claude, Gemini, Grok, Grok on X and DeepSeek. By BlaxDEV.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chat-batch@local.invalid",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "background": {
+    "scripts": [
+      "collection-paths.js",
+      "batch-lock.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://grok.com/*",
+        "https://x.com/*",
+        "https://chat.deepseek.com/*"
+      ],
+      "js": [
+        "collection-paths.js",
+        "history.js",
+        "collections.js",
+        "grok-x.js",
+        "languages.js",
+        "panel.js"
+      ]
+    }
+  ],
+  "author": "BlaxDEV",
+  "icons": {
+    "16": "trash.svg",
+    "32": "trash.svg",
+    "48": "trash.svg",
+    "96": "trash.svg",
+    "128": "trash.svg"
+  },
+  "permissions": [
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*",
+    "https://grok.com/*",
+    "https://x.com/*",
+    "https://chat.deepseek.com/*",
+    "storage"
+  ],
+  "browser_action": {
+    "default_title": "Chat Batch by BlaxDEV",
+    "default_popup": "acceso.html",
+    "default_icon": {
+      "16": "trash.svg",
+      "32": "trash.svg",
+      "48": "trash.svg",
+      "96": "trash.svg",
+      "128": "trash.svg"
+    }
+  }
+}
